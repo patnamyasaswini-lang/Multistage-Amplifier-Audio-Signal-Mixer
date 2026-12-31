@@ -1,0 +1,9 @@
+source,quantity,value,unit,qualification
+images/report/input-voltage-oscilloscope.jpeg,peak-to-peak voltage,0.700,V,report-labelled input capture
+images/report/input-voltage-oscilloscope.jpeg,frequency,3.704,kHz,measurement table reading
+images/report/output-voltage-oscilloscope.jpeg,peak-to-peak voltage,4.88,V,report-labelled output capture
+images/report/output-voltage-oscilloscope.jpeg,frequency,3.676,kHz,measurement table reading
+images/report/function-generator.jpeg,displayed frequency,1.07,kHz,separate function generator photograph
+images/lab/breadboard-dc-measurement.webp,DC voltage,4.99,V,separate bench measurement
+images/lab/oscilloscope-waveforms.webp,CH2 peak-to-peak voltage,1.00,V,separate scope capture
+images/lab/oscilloscope-waveforms.webp,displayed frequency,1.3131,kHz,approximate display reading
